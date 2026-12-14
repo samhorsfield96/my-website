@@ -34,6 +34,27 @@
   orcid: 0000-0002-3859-4073
   plugin: orcid.py
   file: orcid.yaml
+- id: doi:10.1186/s13073-026-01672-4
+  title: A reusable model of pangenome selection informs optimal surveillance strategies
+    over vaccine introductions
+  authors:
+  - Leonie J. Lorenz
+  - Joel Hellewell
+  - Samuel T. Horsfield
+  - Matthew J. Russell
+  - Shrijana Shrestha
+  - Andrew J. Pollard
+  - Stephen D. Bentley
+  - Stephanie W. Lo
+  - Caroline Colijn
+  - Nicholas J. Croucher
+  - John A. Lees
+  publisher: Genome Medicine
+  date: '2026-09-07'
+  link: https://doi.org/hctpww
+  orcid: 0000-0002-3859-4073
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.64898/2026.04.28.721069
   title: Species-specific transformer models of bacterial gene order and content for
     genomic surveillance tasks
@@ -107,12 +128,12 @@
   orcid: 0000-0002-3859-4073
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1038/s44320-025-00180-8
-  title: Unlocking CRISPR-Cas9 editing for widely diverse Dictyostelid species
+- id: doi:10.1101/2025.03.23.644600
+  title: Selection-free CRISPR-Cas9 editing protocol for distant Dictyostelid species
   authors:
   - Mireia Garriga-Canut
   - Nikki Cannon
-  - Matt Benton
+  - Matthew Benton
   - Andrea Zanon
   - Samuel T Horsfield
   - Jacob Scheurich
@@ -120,9 +141,9 @@
   - John Lees
   - Alexandre Paix
   - Jordi van Gestel
-  publisher: Molecular Systems Biology
-  date: '2026-01-12'
-  link: https://doi.org/hcd7xw
+  publisher: openRxiv
+  date: '2025-03-25'
+  link: https://doi.org/hb8vks
   orcid: 0000-0002-3859-4073
   plugin: orcid.py
   file: orcid.yaml
@@ -141,27 +162,6 @@
   publisher: openRxiv
   date: '2025-12-30'
   link: https://doi.org/hcd2rn
-  orcid: 0000-0002-3859-4073
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.64898/2025.12.18.695090
-  title: A reusable model of pangenome selection informs optimal surveillance strategies
-    over vaccine introductions
-  authors:
-  - Leonie J. Lorenz
-  - Joel Hellewell
-  - Samuel T. Horsfield
-  - Matthew J. Russell
-  - Shrijana Shrestha
-  - Andrew J. Pollard
-  - Stephen D. Bentley
-  - Stephanie W. Lo
-  - Caroline Colijn
-  - Nicholas J. Croucher
-  - John A. Lees
-  publisher: openRxiv
-  date: '2025-12-21'
-  link: https://doi.org/hb8vkn
   orcid: 0000-0002-3859-4073
   plugin: orcid.py
   file: orcid.yaml
@@ -269,25 +269,6 @@
   publisher: Genome Research
   date: '2025-03-04'
   link: https://doi.org/hb8vkr
-  orcid: 0000-0002-3859-4073
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.1101/2025.03.23.644600
-  title: Selection-free CRISPR-Cas9 editing protocol for distant Dictyostelid species
-  authors:
-  - Mireia Garriga-Canut
-  - Nikki Cannon
-  - Matthew Benton
-  - Andrea Zanon
-  - Samuel T Horsfield
-  - Jacob Scheurich
-  - Kim Remans
-  - John Lees
-  - Alexandre Paix
-  - Jordi van Gestel
-  publisher: openRxiv
-  date: '2025-03-25'
-  link: https://doi.org/hb8vks
   orcid: 0000-0002-3859-4073
   plugin: orcid.py
   file: orcid.yaml
